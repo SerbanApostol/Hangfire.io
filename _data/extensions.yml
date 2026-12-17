@@ -69,6 +69,11 @@
       description: Allows you combine Hangfire.Console with Serilog
       url: https://github.com/AnderssonPeter/Hangfire.Console.Extensions
       author: AnderssonPeter
+      
+    - name: RBC.Hangfire.Console.SearchExtension
+      description: A simple page to search Hangfire jobs by date, recurring job name, job ID, and console or exception content.
+      url: https://github.com/SerbanApostol/Hangfire.Console.SearchExtension
+      author: SerbanApostol
 
     - name: Hangfire.Core.Dashboard.Management
       description: Adds a management dashboard to manually queue jobs.
@@ -165,6 +170,11 @@
       url: https://github.com/bamotav/Hangfire.RecurringJobAdmin
       author: bamotav
       
+    - name: RBC.Hangfire.RecurringJobAdmin
+      description: A simple dashboard to manage Hangfire's recurring jobs.
+      url: https://github.com/SerbanApostol/Hangfire.RecurringJobAdmin
+      author: SerbanApostol
+      
     - name: Hangfire.JobsLogger
       description: A Hangfire extension to store a log during job execution.
       url: https://github.com/raisedapp/Hangfire.JobsLogger
@@ -219,11 +229,6 @@
       description: Publishers create Hangfire Jobs for subscribers by broadcasting events
       url: https://github.com/SitholeWB/SubPub.Hangfire
       author: sitholewb
-      
-    - name: RBC.Hangfire.RecurringJobAdmin
-      description: A simple dashboard to manage Hangfire's recurring jobs.
-      url: https://github.com/SerbanApostol/Hangfire.RecurringJobAdmin
-      author: SerbanApostol
 
     - name: Effektor.Hangfire.Idempotent
       description: Idempotent job filter for Hangfire.
